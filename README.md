@@ -181,7 +181,7 @@ Windows 10 / 11 (64-bit) 対応・追加ランタイム不要ですぐに使い�
   - [2026/10/23号（初回リリース）](https://forest.watch.impress.co.jp/docs/digest/2150874.html)
 - **🇯🇵 Vector（ベクター ソフトライブラリ公式収録）**：[SnapBolt ダウンロードページ (SE529929)](https://www.vector.co.jp/soft/winnt/art/se529929.html)
 - **📰 活動者なび 紹介記事**：[Windows向けスクショツールSnapBolt公開、Pro機能は月額100円・買い切り980円](https://katsudousha.com/news-snapbolt-screenshot-tool-release/)
-- **🌐 公式サイト（Pro6回無料招待リンク）**：[https://snapbolt.dev/r/8Y9PHK](https://snapbolt.dev/r/8Y9PHK)
+- **🌐 公式サイト（初回14日間 ⚡∞ お試し招待リンク）**：[https://snapbolt.dev/r/8Y9PHK](https://snapbolt.dev/r/8Y9PHK)
 - **🛠️ Windows 11 スクショお悩み解決・業務効率化ガイド**：
   - [Windows 11で `Win + Shift + S` が反応しない・遅い原因と0.1秒代替解決策](https://snapbolt.dev/ja/win-shift-s-not-working-slow)
   - [Snipping Toolの「勝手な自動保存・OneDrive容量圧迫」をゼロにする方法](https://snapbolt.dev/ja/snipping-tool-disable-auto-save)
