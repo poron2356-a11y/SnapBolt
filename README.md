@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9MTBJHKWKM43"><img src="https://img.shields.io/badge/Microsoft_Store-Official_Certified_App-0078D4?style=for-the-badge&logo=microsoft" alt="Get it from Microsoft Store"></a>
   <a href="https://snapbolt.dev/store-installer"><img src="https://img.shields.io/badge/Signed_Web_Installer-0.8_MB_(.exe)-059669?style=for-the-badge&logo=windows" alt="Microsoft-Signed 0.8 MB Web Installer"></a>
-  <a href="https://forest.watch.impress.co.jp/docs/digest/2155649.html"><img src="https://img.shields.io/badge/Featured_on-窓の杜_(Mado_no_Mori_x3)-10b981?style=for-the-badge" alt="Featured on 窓の杜 x3"></a>
+  <a href="https://forest.watch.impress.co.jp/docs/digest/2165456.html"><img src="https://img.shields.io/badge/Featured_on-窓の杜_(Mado_no_Mori_x5)-10b981?style=for-the-badge" alt="Featured on 窓の杜 x5"></a>
   <a href="https://github.com/poron2356-a11y/SnapBolt/releases/latest"><img src="https://img.shields.io/badge/Version-v2.7.3-3b82f6?style=for-the-badge" alt="Version v2.7.3"></a>
   <a href="https://snapbolt.dev/en/r/8Y9PHK"><img src="https://img.shields.io/badge/Languages-8_Native_(JA·EN·繁·简·KO·DE·ES·PT)-8b5cf6?style=for-the-badge" alt="8 Languages"></a>
   <a href="https://snapbolt.dev/en/r/8Y9PHK"><img src="https://img.shields.io/badge/Platform-Windows_10_%2F_11_(x64)-0ea5e9?style=for-the-badge" alt="Platform Windows 10/11"></a>
@@ -93,7 +93,7 @@
   <img src="https://snapbolt.dev/assets/demo_auto_mosaic.gif" alt="SnapBolt 日本語版 1クリック自動モザイク＆ピクセル定規デモ" width="760">
 </p>
 
-**SnapBolt（スナップボルト）** は、Windows 10 / 11 で毎日の手順書作成・バグ報告・開発業務を10倍速くするために設計された、**完全オフライン（外部送信ゼロ）・軽量ネイティブ設計** のオールインワン画面キャプチャ＆録画ユーティリティです（[**窓の杜 3度掲載（2026年10月23日号・10月29日号・11月11日号）**](https://forest.watch.impress.co.jp/docs/digest/2155649.html) ／ [**Vector ソフトライブラリ公式収録**](https://www.vector.co.jp/soft/winnt/art/se529929.html) ／ [**無料ブラウザモザイクWebツール**](https://snapbolt.dev/mosaic)）。
+**SnapBolt（スナップボルト）** は、Windows 10 / 11 で毎日の手順書作成・バグ報告・開発業務を10倍速くするために設計された、**完全オフライン（外部送信ゼロ）・軽量ネイティブ設計** のオールインワン画面キャプチャ＆録画ユーティリティです（[**窓の杜 5度掲載（2026年10/23・10/29・11/11・12/1・12/16号）**](https://forest.watch.impress.co.jp/docs/digest/2165456.html) ／ [**Vector ソフトライブラリ公式収録**](https://www.vector.co.jp/soft/winnt/art/se529929.html) ／ [**無料ブラウザモザイクWebツール**](https://snapbolt.dev/mosaic)）。
 
 ### ✨ 主な機能（v2.7.3 最新版 — 世界8言語ネイティブ対応！）
 
@@ -175,7 +175,9 @@ Windows 10 / 11 (64-bit) 対応・追加ランタイム不要ですぐに使い�
 
 ## 📝 解説記事・リンク集
 
-- **🏆 窓の杜（Impress）掲載実績（3回掲載）**：
+- **🏆 窓の杜（Impress）掲載実績（5回掲載）**：
+  - [2026/12/16号（v2.7.3・ボルトポイント制刷新＆無料Webツール12種）](https://forest.watch.impress.co.jp/docs/digest/2165456.html)
+  - [2026/12/01号（v2.7.0・無料Webツール12種＆アップデート）](https://forest.watch.impress.co.jp/docs/digest/2161024.html)
   - [2026/11/11号（v2.6.4・1クリック個人情報自動モザイク＆ピクセル定規）](https://forest.watch.impress.co.jp/docs/digest/2155649.html)
   - [2026/10/29号（v2.4.0・Microsoft Store公式版）](https://forest.watch.impress.co.jp/docs/digest/2152375.html)
   - [2026/10/23号（初回リリース）](https://forest.watch.impress.co.jp/docs/digest/2150874.html)
