@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9MTBJHKWKM43"><img src="https://img.shields.io/badge/Microsoft_Store-Official_Certified_App-0078D4?style=for-the-badge&logo=microsoft" alt="Get it from Microsoft Store"></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/abjfamkcjlfaecdnagkcabgahmegefbi"><img src="https://img.shields.io/badge/Microsoft_Edge-Web_Clipper_Add--on-0078D7?style=for-the-badge&logo=microsoftedge" alt="Get SnapBolt Web Clipper on Microsoft Edge Add-ons"></a>
   <a href="https://snapbolt.dev/store-installer"><img src="https://img.shields.io/badge/Signed_Web_Installer-0.8_MB_(.exe)-059669?style=for-the-badge&logo=windows" alt="Microsoft-Signed 0.8 MB Web Installer"></a>
   <a href="https://forest.watch.impress.co.jp/docs/digest/2165456.html"><img src="https://img.shields.io/badge/Featured_on-窓の杜_(Mado_no_Mori_x5)-10b981?style=for-the-badge" alt="Featured on 窓の杜 x5"></a>
   <a href="https://github.com/poron2356-a11y/SnapBolt/releases/latest"><img src="https://img.shields.io/badge/Version-v2.7.5-3b82f6?style=for-the-badge" alt="Version v2.7.5"></a>
@@ -18,7 +19,9 @@
   &nbsp;|&nbsp;
   ⚡ <a href="https://snapbolt.dev/store-installer"><b>Microsoft-Signed 0.8 MB Installer (.exe)</b></a>
   &nbsp;|&nbsp;
-  🔒 <a href="https://snapbolt.dev/en/tools"><b>9 Free Online Browser Tools (Sticker BG Remover, Grid Splitter, Stitch, Annotate &amp; Redact)</b></a>
+  🔒 <a href="https://snapbolt.dev/en/tools"><b>12 Free Online Browser Tools (Sticker BG Remover, Grid Splitter, Stitch, Annotate &amp; Redact)</b></a>
+  &nbsp;|&nbsp;
+  🧩 <a href="https://microsoftedge.microsoft.com/addons/detail/abjfamkcjlfaecdnagkcabgahmegefbi"><b>Microsoft Edge Web Clipper</b></a>
   <br>
   🇯🇵 <a href="https://snapbolt.dev/r/8Y9PHK"><b>日本語</b></a> ·
   🌐 <a href="https://snapbolt.dev/en/r/8Y9PHK"><b>English</b></a> ·
@@ -149,7 +152,7 @@ Windows 10 / 11 (64-bit) 対応・追加ランタイム不要ですぐに使い�
 
 - **🌐 公式サイトからダウンロード（初回14日間 ⚡∞ お試し特典つき）**  
   👉 **[日本語ページ](https://snapbolt.dev/r/8Y9PHK)** | **[English Page](https://snapbolt.dev/en/r/8Y9PHK)** | **[💎 Global Lifetime Pro ($14.99 USD on Gumroad)](https://poron1.gumroad.com/l/snapbolt)**
-  > 紹介コード **`8Y9PHK`** が自動適用され、初回 **Pro全機能 ⚡∞ お試し期間が通常の7日間 → 14日間に倍増** します（終了後も無編集の撮影・コピーは0ptずっと無料＆毎日 +5pt 自動回復のボルトポイント制・最大10pt / 編集保存 1pt〜で利用可）。
+  > 紹介コード **`8Y9PHK`** が自動適用され、初回 **Pro全機能 ⚡∞ お試し期間が通常の7日間 → 14日間に倍増** します（終了後も無編集の撮影・コピーは0ptずっと無料＆毎日 +2pt 自動回復のボルトポイント制・最大6pt / 編集保存 1pt〜で利用可）。
 
 - **📦 GitHub Releases から直接ダウンロード**  
   👉 **[Releases ページ](https://github.com/poron2356-a11y/SnapBolt/releases/latest)** からオフライン用フルインストーラー版またはポータブルZIP版を入手できます。
@@ -182,6 +185,7 @@ Windows 10 / 11 (64-bit) 対応・追加ランタイム不要ですぐに使い�
   - [2026/10/29号（v2.4.0・Microsoft Store公式版）](https://forest.watch.impress.co.jp/docs/digest/2152375.html)
   - [2026/10/23号（初回リリース）](https://forest.watch.impress.co.jp/docs/digest/2150874.html)
 - **🇯🇵 Vector（ベクター ソフトライブラリ公式収録）**：[SnapBolt ダウンロードページ (SE529929)](https://www.vector.co.jp/soft/winnt/art/se529929.html)
+- **🧩 Microsoft Edge 公式アドオン**：[SnapBolt Web Clipper（無料ブラウザ拡張）](https://microsoftedge.microsoft.com/addons/detail/abjfamkcjlfaecdnagkcabgahmegefbi)
 - **📰 活動者なび 紹介記事**：[Windows向けスクショツールSnapBolt公開、Pro機能は月額100円・買い切り980円](https://katsudousha.com/news-snapbolt-screenshot-tool-release/)
 - **🌐 公式サイト（初回14日間 ⚡∞ お試し招待リンク）**：[https://snapbolt.dev/r/8Y9PHK](https://snapbolt.dev/r/8Y9PHK)
 - **🛠️ Windows 11 スクショお悩み解決・業務効率化ガイド**：
