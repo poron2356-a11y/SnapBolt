@@ -2,7 +2,7 @@
 
 Need to show someone where to click? Press **Print Screen**, select an area and draw an arrow. Press **Enter** to copy, then paste the screenshot into your reply.
 
-When you stop recording, the editor opens. Cut out the wait while the file saves and show “Click Save” just as you press the button. Export the result as a silent MP4 or GIF.
+Recording a quick walkthrough? Click **Finish & Edit**, cut out the wait and add “Click Save” just as the button appears. Save the clip as a silent MP4 or GIF.
 
 [Get SnapBolt on Microsoft Store](https://apps.microsoft.com/detail/9MTBJHKWKM43?cid=sb_github_01) · [Website](https://snapbolt.dev/en?utm_source=github&utm_campaign=issue_clip_01) · [Windows x64 downloads](https://github.com/poron2356-a11y/SnapBolt/releases/latest) · [日本語の使い方](#日本語の使い方)
 
@@ -13,9 +13,11 @@ When you stop recording, the editor opens. Cut out the wait while the file saves
 ## Cut a pause and add a caption
 
 1. With SnapBolt running, press **Ctrl + Shift + R** and select an area to record.
-2. Stop the recording. Choose **Cut Range**, drag across the pause and click **Cut Selected Range**.
+2. Click **Finish & Edit** to keep your recording. Choose **Cut Range**, drag across the pause and click **Cut Selected Range**.
 3. Choose **Subtitles** and drag across the time range for your caption. Type the text, move it into place and click **Apply Subtitle Here**.
 4. Save or copy the result as a GIF or MP4.
+
+Closing the recording bar discards the recording. A clip can contain up to 1,500 frames. At the default 12 fps that’s about 2 minutes and 5 seconds.
 
 [![The caption “Click Save” is shown only during the selected part.](https://snapbolt.dev/assets/demo/v277/en/caption.png)](https://snapbolt.dev/en/demo/recording?t=4&utm_source=github&utm_campaign=issue_clip_01)
 
@@ -36,6 +38,8 @@ You can copy or save an unedited screenshot and record up to five seconds withou
 For recordings, the point cost depends on the length before any cuts. Pro is a one-time purchase with no point limits. See the [current plans](https://snapbolt.dev/en#pricing).
 
 ## Installation
+
+[What changed in v2.7.8](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.8) · Lower memory use for still screens, more accurate MP4 captions and safer file replacement.
 
 Windows 10 and 11, x64. Choose the [Microsoft Store](https://apps.microsoft.com/detail/9MTBJHKWKM43?cid=sb_github_01) for Store updates. For a standalone installer or portable ZIP, open [Releases](https://github.com/poron2356-a11y/SnapBolt/releases/latest) and look under **Assets** for the files named **SnapBolt**. The desktop app is proprietary. This repository hosts documentation and downloads.
 
@@ -60,12 +64,14 @@ SnapBolt（スナップボルト）は、スクショも録画も撮ったその
 
 [矢印で返信する実演（8秒）](https://snapbolt.dev/demo/arrow?utm_source=github&utm_campaign=issue_clip_01) · [見本のスクショに矢印を引いてみる](https://snapbolt.dev/tools/screenshot-annotate?utm_source=github&utm_campaign=issue_clip_01)
 
-動きも見せたいときは **Ctrl + Shift + R** で画面録画。止めると、すぐに編集画面が開きます。
+動きも見せたいときは **Ctrl + Shift + R** で画面録画。**「完了・編集」** を押すと、すぐにカットやテロップ入れができます。
 
 - **待ち時間をカット**　「区間カット」で不要な部分をドラッグし、「この区間をカット」を押します。
 - **テロップを入れる**　「字幕・テロップ」で文字を出す区間をドラッグ。「ここをクリック」と入力し、位置を決めて「この場所に字幕を書き込む」を押します。
 
-MP4かGIFで保存できます。音声は入りません。
+MP4かGIFで保存できます。音声は入りません。録画バーを閉じると録画は破棄されます。録画は1回1,500コマまでで、標準の毎秒12コマなら約2分5秒です。
+
+[v2.7.8の変更点](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.8)　動きの少ない画面を録画するときのメモリ使用量を減らし、MP4のテロップのずれと上書き保存の不具合を修正しました。
 
 [カットとテロップの実演（14秒）](https://snapbolt.dev/demo/recording?utm_source=github&utm_campaign=issue_clip_01) · [5秒の録画でカットとテロップを試す](https://snapbolt.dev/ja/windows-gif-recorder?utm_source=github&utm_campaign=issue_clip_01#try-edit)
 
