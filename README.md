@@ -19,7 +19,7 @@ To walk someone through a task, record your screen. As soon as you stop, you can
 
 [![The caption “Click Save” is shown only during the selected part.](https://snapbolt.dev/assets/demo/v277/en/caption.png)](https://snapbolt.dev/assets/demo/v277/en/cut-caption.mp4)
 
-[Watch the 14-second edit](https://snapbolt.dev/assets/demo/v277/en/cut-caption.mp4) · [Follow the steps with a five-second recording](https://snapbolt.dev/en/blog/record-screen-to-gif-windows-11-free)
+[Edit a 5-second clip in your browser](https://snapbolt.dev/en/screen-recorder-gif-mp4?utm_source=github&utm_campaign=issue_clip_01#try-edit) · [Watch the 14-second edit](https://snapbolt.dev/assets/demo/v277/en/cut-caption.mp4) · [Read the steps](https://snapbolt.dev/en/blog/record-screen-to-gif-windows-11-free)
 
 For longer pages, **Ctrl + Shift + L** takes a scrolling screenshot. Use **Ctrl + Shift + O** to copy text from an error message.
 
@@ -65,7 +65,7 @@ SnapBolt（スナップボルト）は、スクショも録画も撮ったその
 
 MP4かGIFで保存できます。音声は入りません。
 
-[スクショを撮って返信する例（8秒）](https://snapbolt.dev/assets/demo/v277/ja/arrow.mp4) · [カットとテロップの例（14秒）](https://snapbolt.dev/assets/demo/v277/ja/cut-caption.mp4) · [画面を見ながら試す](https://snapbolt.dev/ja/windows-gif-recorder)
+[スクショを撮って返信する例（8秒）](https://snapbolt.dev/assets/demo/v277/ja/arrow.mp4) · [カットとテロップの例（14秒）](https://snapbolt.dev/assets/demo/v277/ja/cut-caption.mp4) · [5秒の録画でカットとテロップを試す](https://snapbolt.dev/ja/windows-gif-recorder?utm_source=github&utm_campaign=issue_clip_01#try-edit)
 
 編集していないスクショの保存・コピーと5秒までの録画にはポイントを使いません。通常7日間のPro体験後は、矢印を入れた画像のコピーや保存に1ポイント、文字認識や自動モザイクなどに各3ポイント、スクロール撮影や5秒を超える録画に各5ポイント使います。12時間に1ポイント、最大6ポイントまで回復します。買い切りのProではポイントを使いません。
 
