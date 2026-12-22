@@ -2,13 +2,13 @@
 
 Need to show someone where to click? Press **Print Screen**, select an area and draw an arrow. Press **Enter** to copy, then paste the screenshot into your reply.
 
-To walk someone through a task, record your screen. As soon as you stop, you can cut out the wait for a file to open and add “Click Save” as the button appears. Save the result as a silent MP4 or GIF.
+When you stop recording, the editor opens. Cut out the wait while the file saves and show “Click Save” just as you press the button. Export the result as a silent MP4 or GIF.
 
 [Get SnapBolt on Microsoft Store](https://apps.microsoft.com/detail/9MTBJHKWKM43?cid=sb_github_01) · [Website](https://snapbolt.dev/en?utm_source=github&utm_campaign=issue_clip_01) · [Windows x64 downloads](https://github.com/poron2356-a11y/SnapBolt/releases/latest) · [日本語の使い方](#日本語の使い方)
 
-[![An arrow and red box show which button saves the monthly report.](https://snapbolt.dev/assets/demo/v277/en/arrow.png)](https://snapbolt.dev/assets/demo/v277/en/arrow.mp4)
+[![An arrow and red box show which button saves the monthly report.](https://snapbolt.dev/assets/demo/v277/en/arrow.png)](https://snapbolt.dev/en/demo/arrow?utm_source=github&utm_campaign=issue_clip_01)
 
-[Watch the 8-second screenshot example](https://snapbolt.dev/assets/demo/v277/en/arrow.mp4) · [Try adding a box in your browser](https://snapbolt.dev/en/tools)
+[Watch the 8-second screenshot example](https://snapbolt.dev/en/demo/arrow?utm_source=github&utm_campaign=issue_clip_01) · [Draw an arrow on a sample screenshot](https://snapbolt.dev/en/tools/screenshot-annotate?utm_source=github&utm_campaign=issue_clip_01)
 
 ## Cut a pause and add a caption
 
@@ -17,9 +17,9 @@ To walk someone through a task, record your screen. As soon as you stop, you can
 3. Choose **Subtitles** and drag across the time range for your caption. Type the text, move it into place and click **Apply Subtitle Here**.
 4. Save or copy the result as a GIF or MP4.
 
-[![The caption “Click Save” is shown only during the selected part.](https://snapbolt.dev/assets/demo/v277/en/caption.png)](https://snapbolt.dev/assets/demo/v277/en/cut-caption.mp4)
+[![The caption “Click Save” is shown only during the selected part.](https://snapbolt.dev/assets/demo/v277/en/caption.png)](https://snapbolt.dev/en/demo/recording?t=4&utm_source=github&utm_campaign=issue_clip_01)
 
-[Edit a 5-second clip in your browser](https://snapbolt.dev/en/screen-recorder-gif-mp4?utm_source=github&utm_campaign=issue_clip_01#try-edit) · [Watch the 14-second edit](https://snapbolt.dev/assets/demo/v277/en/cut-caption.mp4) · [Read the steps](https://snapbolt.dev/en/blog/record-screen-to-gif-windows-11-free)
+[Edit a 5-second clip in your browser](https://snapbolt.dev/en/screen-recorder-gif-mp4?utm_source=github&utm_campaign=issue_clip_01#try-edit) · [Watch the 14-second edit](https://snapbolt.dev/en/demo/recording?utm_source=github&utm_campaign=issue_clip_01) · [Read the steps](https://snapbolt.dev/en/blog/record-screen-to-gif-windows-11-free)
 
 For longer pages, **Ctrl + Shift + L** takes a scrolling screenshot. Use **Ctrl + Shift + O** to copy text from an error message.
 
@@ -58,6 +58,8 @@ SnapBolt（スナップボルト）は、スクショも録画も撮ったその
 
 「どこを押せばいい？」と聞かれたら、**Print Screen** を押して範囲を囲みます。ボタンに矢印を引いて **Enter** でコピー。あとは返信欄に貼るだけです。
 
+[矢印で返信する実演（8秒）](https://snapbolt.dev/demo/arrow?utm_source=github&utm_campaign=issue_clip_01) · [見本のスクショに矢印を引いてみる](https://snapbolt.dev/tools/screenshot-annotate?utm_source=github&utm_campaign=issue_clip_01)
+
 動きも見せたいときは **Ctrl + Shift + R** で画面録画。止めると、すぐに編集画面が開きます。
 
 - **待ち時間をカット**　「区間カット」で不要な部分をドラッグし、「この区間をカット」を押します。
@@ -65,9 +67,9 @@ SnapBolt（スナップボルト）は、スクショも録画も撮ったその
 
 MP4かGIFで保存できます。音声は入りません。
 
-[スクショを撮って返信する例（8秒）](https://snapbolt.dev/assets/demo/v277/ja/arrow.mp4) · [カットとテロップの例（14秒）](https://snapbolt.dev/assets/demo/v277/ja/cut-caption.mp4) · [5秒の録画でカットとテロップを試す](https://snapbolt.dev/ja/windows-gif-recorder?utm_source=github&utm_campaign=issue_clip_01#try-edit)
+[カットとテロップの実演（14秒）](https://snapbolt.dev/demo/recording?utm_source=github&utm_campaign=issue_clip_01) · [5秒の録画でカットとテロップを試す](https://snapbolt.dev/ja/windows-gif-recorder?utm_source=github&utm_campaign=issue_clip_01#try-edit)
 
-編集していないスクショの保存・コピーと5秒までの録画にはポイントを使いません。通常7日間のPro体験後は、矢印を入れた画像のコピーや保存に1ポイント、文字認識や自動モザイクなどに各3ポイント、スクロール撮影や5秒を超える録画に各5ポイント使います。12時間に1ポイント、最大6ポイントまで回復します。買い切りのProではポイントを使いません。
+編集していないスクショの保存・コピーと、カット前の長さが5秒までの録画にはポイントを使いません。通常7日間のPro体験後は、矢印を入れた画像のコピーや保存に1ポイント、文字認識や自動モザイクなどに各3ポイント、スクロール撮影や5秒を超える録画に各5ポイント使います。12時間に1ポイント、最大6ポイントまで回復します。買い切りのProではポイントを使いません。
 
 [日本語サイト](https://snapbolt.dev/?utm_source=github&utm_campaign=issue_clip_01) · [無料で試せるWebツール](https://snapbolt.dev/tools) · [Microsoft Store](https://apps.microsoft.com/detail/9MTBJHKWKM43?hl=ja-jp&gl=JP&cid=sb_github_01)
 
