@@ -23,6 +23,8 @@ Closing the recording bar discards the recording. A clip can contain up to 1,500
 
 [Edit a 5-second clip in your browser](https://snapbolt.dev/en/screen-recorder-gif-mp4?utm_source=github&utm_campaign=issue_clip_01#try-edit) · [Watch the 14-second edit](https://snapbolt.dev/en/demo/recording?utm_source=github&utm_campaign=issue_clip_01) · [Read the steps](https://snapbolt.dev/en/blog/record-screen-to-gif-windows-11-free)
 
+[Cut out a pause, add a caption and save a GIF](https://snapbolt.dev/en/tools/video-to-gif?utm_source=github&utm_campaign=gif_tool_01). Try the sample or open a short MP4 or WebM. Your video stays in your browser.
+
 For longer pages, **Ctrl + Shift + L** takes a scrolling screenshot. Use **Ctrl + Shift + O** to copy text from an error message.
 
 ## What is free?
@@ -39,7 +41,7 @@ For recordings, the point cost depends on the length before any cuts. Pro is a o
 
 ## Installation
 
-[What changed in v2.7.8](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.8) · Lower memory use for still screens, more accurate MP4 captions and safer file replacement.
+[What changed in v2.7.9](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.9) · Please update before opening capture history. This release fixes a bug that could rename or delete some images and keeps manually saved files where you put them.
 
 Windows 10 and 11, x64. Choose the [Microsoft Store](https://apps.microsoft.com/detail/9MTBJHKWKM43?cid=sb_github_01) for Store updates. For a standalone installer or portable ZIP, open [Releases](https://github.com/poron2356-a11y/SnapBolt/releases/latest) and look under **Assets** for the files named **SnapBolt**. The desktop app is proprietary. This repository hosts documentation and downloads.
 
@@ -71,9 +73,11 @@ SnapBolt（スナップボルト）は、スクショも録画も撮ったその
 
 MP4かGIFで保存できます。音声は入りません。録画バーを閉じると録画は破棄されます。録画は1回1,500コマまでで、標準の毎秒12コマなら約2分5秒です。
 
-[v2.7.8の変更点](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.8)　動きの少ない画面を録画するときのメモリ使用量を減らし、MP4のテロップのずれと上書き保存の不具合を修正しました。
+[v2.7.9の変更点](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.9)　**履歴を開く前に更新してください。** 一部の画像が改名・削除される不具合と、保存先を選んだ画像が移動する不具合を直しました。
 
 [カットとテロップの実演（14秒）](https://snapbolt.dev/demo/recording?utm_source=github&utm_campaign=issue_clip_01) · [5秒の録画でカットとテロップを試す](https://snapbolt.dev/ja/windows-gif-recorder?utm_source=github&utm_campaign=issue_clip_01#try-edit)
+
+[録画の待ち時間を切り、テロップを入れてGIFにする](https://snapbolt.dev/tools/video-to-gif?utm_source=github&utm_campaign=gif_tool_01)。見本のほかに、手元の短いMP4やWebMもブラウザ内で編集できます。動画はアップロードされません。
 
 編集していないスクショの保存・コピーと、カット前の長さが5秒までの録画にはポイントを使いません。通常7日間のPro体験後は、矢印を入れた画像のコピーや保存に1ポイント、文字認識や自動モザイクなどに各3ポイント、スクロール撮影や5秒を超える録画に各5ポイント使います。12時間に1ポイント、最大6ポイントまで回復します。買い切りのProではポイントを使いません。
 
