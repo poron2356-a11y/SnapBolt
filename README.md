@@ -41,9 +41,13 @@ For recordings, the point cost depends on the length before any cuts. Pro is a o
 
 ## Installation
 
-[What changed in v2.7.9](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.9) · Please update before opening capture history. This release fixes a bug that could rename or delete some images and keeps manually saved files where you put them.
+[What changed in v2.7.11](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11) · Recording timing, smaller GIFs for screen demos, and fixes for repeated rows in scrolling screenshots. Save your work and quit SnapBolt before switching versions.
 
-Windows 10 and 11, x64. Choose the [Microsoft Store](https://apps.microsoft.com/detail/9MTBJHKWKM43?cid=sb_github_01) for Store updates. For a standalone installer or portable ZIP, open [Releases](https://github.com/poron2356-a11y/SnapBolt/releases/latest) and look under **Assets** for the files named **SnapBolt**. The desktop app is proprietary. This repository hosts documentation and downloads.
+If you still use v2.7.8, update before opening capture history. [The fix in v2.7.9](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.9) prevents a bug that could rename or delete some images.
+
+Windows 10 and 11, x64. Choose the [Microsoft Store](https://apps.microsoft.com/detail/9MTBJHKWKM43?cid=sb_github_01) for Store updates. For a standalone installer or ZIP archive, open [Releases](https://github.com/poron2356-a11y/SnapBolt/releases/latest) and look under **Assets** for the files named **SnapBolt**. The desktop app is proprietary. This repository hosts documentation and downloads.
+
+The ZIP version starts with Windows by default. When launched from Downloads, it can copy the app to the default install folder. Turn off automatic startup in Settings if you do not want it to start with Windows. Older ZIP versions can overwrite an installed copy. Avoid opening them again.
 
 **Microsoft Store via Windows Package Manager**
 
@@ -73,7 +77,11 @@ SnapBolt（スナップボルト）は、スクショも録画も撮ったその
 
 MP4かGIFで保存できます。音声は入りません。録画バーを閉じると録画は破棄されます。録画は1回1,500コマまでで、標準の毎秒12コマなら約2分5秒です。
 
-[v2.7.9の変更点](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.9)　**履歴を開く前に更新してください。** 一部の画像が改名・削除される不具合と、保存先を選んだ画像が移動する不具合を直しました。
+[v2.7.11の変更点](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.11)　録画が短く再生される問題と、スクロール撮影で行が重なる問題を直しました。操作手順を録ったGIFの容量も抑えました。版を切り替える前に、作業を保存してタスクトレイからSnapBoltを終了してください。
+
+v2.7.8をお使いの場合は、**履歴を開く前に更新してください。** 一部の画像が改名・削除される不具合は[v2.7.9](https://github.com/poron2356-a11y/SnapBolt/releases/tag/v2.7.9)で修正しました。
+
+ZIP版も初期設定ではWindowsと一緒に起動します。「ダウンロード」から開くと標準のインストール先に本体をコピーすることがあります。自動起動は設定でオフにできます。古いZIP版を起動するとインストール済みの本体が上書きされることがあるため、再実行は避けてください。
 
 [カットとテロップの実演（14秒）](https://snapbolt.dev/demo/recording?utm_source=github&utm_campaign=issue_clip_01) · [5秒の録画でカットとテロップを試す](https://snapbolt.dev/ja/windows-gif-recorder?utm_source=github&utm_campaign=issue_clip_01#try-edit)
 
